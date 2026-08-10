@@ -8,17 +8,17 @@ I am currently open to AI/ML and Data Engineering roles.
 
 * Based in Gainesville, Florida
 * Portfolio: [vishal-akkala.vercel.app](https://vishal-akkala.vercel.app)
-* Working on retrieval systems that stay grounded under pressure, and on how you
-  prove that an LLM system actually works
-* Most interested in the distance between a notebook and something that runs
-  on-call
+* Working on retrieval systems that stay grounded under pressure, and on methods
+  for proving that an LLM system actually works
+* Interested in what it takes to move a model from a notebook to a system that
+  runs on-call
 
 ## Selected work
 
 * **[vishal-portfolio](https://github.com/KiritoKazugaya/vishal-portfolio):** a
-  scroll-driven portfolio built as a single WebGL scene, in which a GPU package
-  powers on and separates into five chapters. Next.js 16, React Three Fiber and
-  GSAP. [View the live site.](https://vishal-akkala.vercel.app)
+  scroll-driven portfolio implemented as a single WebGL scene, in which a GPU
+  package powers on and separates into five chapters. Next.js 16, React Three
+  Fiber and GSAP. [View the live site.](https://vishal-akkala.vercel.app)
 * **[study-tutor-agent](https://github.com/KiritoKazugaya/study-tutor-agent):** a
   multi-agent study assistant covering summarisation, quiz generation,
   LLM-as-a-judge grading and memory that persists across sessions. Written in
